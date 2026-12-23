@@ -1,0 +1,6 @@
+{
+  "name": "Air Canvas",
+  "description": "Draw in the air using real-time local hand tracking via your webcam, MediaPipe Hand Landmarker, and smooth HTML Canvas strokes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
